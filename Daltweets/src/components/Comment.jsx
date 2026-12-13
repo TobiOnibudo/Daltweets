@@ -63,6 +63,6 @@ function Comment({username,text,dateCreated}){
             </p>
         </div>
   )
-};
+}
 
 export default Comment;
