@@ -16,6 +16,6 @@ function Error(){
 </section>
     </div> 
   )
-};
+}
 
 export default Error;
