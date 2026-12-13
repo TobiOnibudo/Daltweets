@@ -3,8 +3,8 @@ import axios from 'axios';
 import { IoIosCloseCircleOutline } from 'react-icons/io';
 
 const AddMembers = ({isVisible, onClose,groupName,isAdmin}) => {
-  if ( !isVisible ) return null;  
   const [userName, setUserName] = useState("");
+  if ( !isVisible ) return null;
   const addUser = (e) => {
     e.preventDefault();
     const formData = {
