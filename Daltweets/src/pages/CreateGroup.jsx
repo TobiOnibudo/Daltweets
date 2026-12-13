@@ -3,7 +3,6 @@ import React, { useState } from 'react'
 import { IoIosCloseCircleOutline } from 'react-icons/io';
 
 const CreateGroup = ({isVisible, onClose}) => {
-  if ( !isVisible ) return null;
   const user = JSON.parse(localStorage.getItem("user"));
   const [id, setId] = useState(1);
   const [name, setName] = useState("");
@@ -11,6 +10,7 @@ const CreateGroup = ({isVisible, onClose}) => {
   const [isDeleted,setIsDeleted] = useState(false);
   const [isPublic,setIsPublic] = useState(true);
   const [description,setDescription] = useState("");
+  if ( !isVisible ) return null;
   const createGroup = (e) => {
      e.preventDefault();
      const user = JSON.parse(localStorage.getItem("user"));
